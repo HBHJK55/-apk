@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">مدرستي</string>
+    <string name="app_tagline">رفيق التعلم الذكي للمرحلة الابتدائية</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_lessons">الدروس</string>
+    <string name="nav_exams">الاختبارات</string>
+    <string name="nav_parent">ولي الأمر</string>
+    <string name="semester_first">الفصل الدراسي الأول</string>
+    <string name="semester_second">الفصل الدراسي الثاني</string>
+    <string name="offline_ready">متاح بدون إنترنت</string>
+    <string name="verified_official">محتوى معتمد</string>
+    <string name="template_demo">قالب هيكلي تجريبي</string>
+    <string name="draft_status">مسودة</string>
+</resources>

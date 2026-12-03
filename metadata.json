@@ -1,0 +1,6 @@
+{
+  "name": "مدرستي",
+  "description": "تطبيق تعليمي متكامل لطلاب المرحلة الابتدائية في مصر من الصف الأول إلى الصف السادس، يدعم حسابات أولياء الأمور والأبناء والعمل دون إنترنت والمزامنة السحابية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
